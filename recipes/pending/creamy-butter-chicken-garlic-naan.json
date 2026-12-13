@@ -1,0 +1,459 @@
+{
+  "id": "creamy-butter-chicken-garlic-naan",
+  "title": "Creamy Butter Chicken with Homemade Garlic Naan",
+  "description": "Classic butter chicken with a silky blended and sieved tomato-cream sauce, served with homemade garlic naan. Marinade keeps the chicken tender; passing the sauce through a fine-mesh sieve gives the signature smooth texture.",
+  "source": {
+    "type": "instagram",
+    "url": "https://www.instagram.com/reel/DgK4f0bI1EB/?dmpr=OW11bjQ5aTBzY212",
+    "author": "Sophia Goertz",
+    "addedBy": "JDW818"
+  },
+  "dateAdded": "2026-12-13",
+  "status": "pending",
+  "recipeType": "meal",
+  "componentOf": [],
+  "yield": null,
+  "cuisine": "Indian",
+  "tags": [
+    "butter chicken",
+    "curry",
+    "Indian",
+    "weeknight",
+    "garlic naan",
+    "naan"
+  ],
+  "mainProtein": "chicken",
+  "equipment": [
+    "skillet",
+    "blender",
+    "fine-mesh sieve"
+  ],
+  "activeTimeMin": 40,
+  "totalTimeMin": 60,
+  "serves": 4,
+  "vegetarian": {
+    "status": "needs-parallel-cook",
+    "notes": "Marinate and sear paneer or chickpeas in a separate pan instead of chicken. Everything else—sauce, naan—is vegetarian as written. Keep the chicken and vegetarian proteins separate through the simmer step, then plate from the same sauce.",
+    "swaps": [
+      {
+        "ingredientId": "i01",
+        "with": "500g paneer cut into bite-sized pieces, or 2 cans chickpeas drained"
+      }
+    ]
+  },
+  "ingredients": [
+    {
+      "id": "i01",
+      "qty": 500,
+      "unit": "g",
+      "item": "boneless chicken",
+      "prep": "cut into bite-sized pieces",
+      "note": null,
+      "section": "meat",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i02",
+      "qty": 0.25,
+      "unit": "cup",
+      "item": "plain yogurt",
+      "prep": null,
+      "note": null,
+      "section": "dairy",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i03",
+      "qty": 1,
+      "unit": "tbsp",
+      "item": "lemon juice",
+      "prep": null,
+      "note": null,
+      "section": "produce",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i04",
+      "qty": 2,
+      "unit": null,
+      "item": "garlic cloves",
+      "prep": "minced",
+      "note": "for marinade",
+      "section": "produce",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i05",
+      "qty": 1,
+      "unit": "tsp",
+      "item": "paprika",
+      "prep": null,
+      "note": "for marinade",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i06",
+      "qty": 1,
+      "unit": "tsp",
+      "item": "garam masala",
+      "prep": null,
+      "note": "for marinade",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i07",
+      "qty": 0.5,
+      "unit": "tsp",
+      "item": "ground cumin",
+      "prep": null,
+      "note": "for marinade",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i08",
+      "qty": 0.5,
+      "unit": "tsp",
+      "item": "ground coriander",
+      "prep": null,
+      "note": "for marinade",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i09",
+      "qty": 0.5,
+      "unit": "tsp",
+      "item": "turmeric",
+      "prep": null,
+      "note": "for marinade",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i10",
+      "qty": 0.5,
+      "unit": "tsp",
+      "item": "chili powder",
+      "prep": null,
+      "note": "for marinade",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i11",
+      "qty": 0.5,
+      "unit": "tsp",
+      "item": "salt",
+      "prep": null,
+      "note": "for marinade",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i12",
+      "qty": 0.25,
+      "unit": "tsp",
+      "item": "black pepper",
+      "prep": null,
+      "note": "for marinade",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i13",
+      "qty": 3,
+      "unit": "tbsp",
+      "item": "butter",
+      "prep": null,
+      "note": "divided: 1 tbsp for searing, 1 tbsp for sauce base, 1 tbsp stirred in at finish",
+      "section": "dairy",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i14",
+      "qty": 1,
+      "unit": null,
+      "item": "small onion",
+      "prep": "finely chopped",
+      "note": null,
+      "section": "produce",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i15",
+      "qty": 3,
+      "unit": null,
+      "item": "garlic cloves",
+      "prep": "minced",
+      "note": "for sauce",
+      "section": "produce",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i16",
+      "qty": 1,
+      "unit": "tbsp",
+      "item": "fresh ginger",
+      "prep": "grated",
+      "note": null,
+      "section": "produce",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i17",
+      "qty": 1,
+      "unit": "tsp",
+      "item": "garam masala",
+      "prep": null,
+      "note": "for sauce",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i18",
+      "qty": 0.5,
+      "unit": "tsp",
+      "item": "ground cumin",
+      "prep": null,
+      "note": "for sauce",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i19",
+      "qty": 0.5,
+      "unit": "tsp",
+      "item": "turmeric",
+      "prep": null,
+      "note": "for sauce",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i20",
+      "qty": 0.5,
+      "unit": "tsp",
+      "item": "chili powder",
+      "prep": null,
+      "note": "for sauce",
+      "section": "spices",
+      "vague": false,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i21",
+      "qty": 1.5,
+      "unit": "cups",
+      "item": "tomato passata",
+      "prep": null,
+      "note": null,
+      "section": "canned",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i22",
+      "qty": 0.5,
+      "unit": "cup",
+      "item": "heavy cream",
+      "prep": null,
+      "note": "plus a splash to serve",
+      "section": "dairy",
+      "vague": false,
+      "optional": false,
+      "scalable": true
+    },
+    {
+      "id": "i23",
+      "qty": null,
+      "unit": null,
+      "item": "salt",
+      "prep": null,
+      "note": "to taste",
+      "section": "spices",
+      "vague": true,
+      "optional": false,
+      "scalable": false
+    },
+    {
+      "id": "i24",
+      "qty": null,
+      "unit": null,
+      "item": "fresh cilantro",
+      "prep": "chopped",
+      "note": "to serve",
+      "section": "produce",
+      "vague": true,
+      "optional": true,
+      "scalable": false
+    },
+    {
+      "id": "i25",
+      "qty": null,
+      "unit": null,
+      "item": "homemade garlic naan",
+      "prep": null,
+      "note": "to serve; recipe not included here",
+      "section": "bakery",
+      "vague": true,
+      "optional": true,
+      "scalable": false
+    }
+  ],
+  "steps": [
+    {
+      "id": "s01",
+      "title": "Marinate the chicken",
+      "text": "Combine {i01} with {i02}, {i03}, {i04}, {i05}, {i06}, {i07}, {i08}, {i09}, {i10}, {i11}, and {i12}. Mix well to coat. Let it marinate while you prep the sauce ingredients.",
+      "timerSeconds": null,
+      "unattended": true,
+      "ingredientIds": [
+        "i01",
+        "i02",
+        "i03",
+        "i04",
+        "i05",
+        "i06",
+        "i07",
+        "i08",
+        "i09",
+        "i10",
+        "i11",
+        "i12"
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Sear the chicken",
+      "text": "Melt 1 tbsp of {i13} in a skillet over medium-high heat. Sear {i01} until browned on both sides, then set aside.",
+      "timerSeconds": null,
+      "unattended": false,
+      "ingredientIds": [
+        "i13",
+        "i01"
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Build the sauce base",
+      "text": "In the same pan, melt another 1 tbsp of {i13} over medium heat. Cook {i14} until soft. Stir in {i15}, {i16}, {i17}, {i18}, {i19}, and {i20} and cook for about 1 minute.",
+      "timerSeconds": 60,
+      "unattended": false,
+      "ingredientIds": [
+        "i13",
+        "i14",
+        "i15",
+        "i16",
+        "i17",
+        "i18",
+        "i19",
+        "i20"
+      ]
+    },
+    {
+      "id": "s04",
+      "title": "Simmer with passata",
+      "text": "Add {i21} to the pan and simmer for 10 minutes.",
+      "timerSeconds": 600,
+      "unattended": true,
+      "ingredientIds": [
+        "i21"
+      ]
+    },
+    {
+      "id": "s05",
+      "title": "Stir in cream",
+      "text": "Stir {i22} into the sauce.",
+      "timerSeconds": null,
+      "unattended": false,
+      "ingredientIds": [
+        "i22"
+      ]
+    },
+    {
+      "id": "s06",
+      "title": "Blend and sieve the sauce",
+      "text": "Transfer the sauce to a blender and blend until smooth. Pass it through a fine-mesh sieve for a silky texture, then pour it back into the pan.",
+      "timerSeconds": null,
+      "unattended": false,
+      "ingredientIds": []
+    },
+    {
+      "id": "s07",
+      "title": "Finish with chicken and butter",
+      "text": "Return the seared {i01} to the pan. Simmer gently until the chicken is cooked through. Stir in the remaining 1 tbsp of {i13} and season with {i23} to taste.",
+      "timerSeconds": null,
+      "unattended": false,
+      "ingredientIds": [
+        "i01",
+        "i13",
+        "i23"
+      ]
+    },
+    {
+      "id": "s08",
+      "title": "Serve",
+      "text": "Finish with a swirl of {i22} and {i24}. Serve with warm {i25}.",
+      "timerSeconds": null,
+      "unattended": false,
+      "ingredientIds": [
+        "i22",
+        "i24",
+        "i25"
+      ]
+    }
+  ],
+  "household": {
+    "lastCooked": null,
+    "timesCooked": null,
+    "ratings": {},
+    "kidNotes": null,
+    "inRotation": true
+  },
+  "rawText": "CAPTION (as written by the author -- trust these amounts):\nCreamy butter chicken with homemade garlic naan 🧄\n\nrecipe below\n\ningredients\n\nchicken marinade\n500 g boneless chicken, cut into bite-sized pieces\n¼ cup plain yogurt\n1 tbsp lemon juice\n2 garlic cloves, minced\n1 tsp paprika\n1 tsp garam masala\n½ tsp ground cumin\n½ tsp ground coriander\n½ tsp turmeric\n½ tsp chili powder\n½ tsp salt\n¼ tsp black pepper\n\nbutter chicken sauce\n3 tbsp butter, divided\n1 small onion, finely chopped\n3 garlic cloves, minced\n1 tbsp grated ginger\n1 tsp garam masala\n½ tsp ground cumin\n½ tsp turmeric\n½ tsp chili powder\n1½ cups tomato passata\n½ cup heavy cream, plus a splash to serve\nsalt, to taste\n\nto serve\nfresh cilantro, chopped\nhomemade garlic naan\n\nmethod\n\nmix the chicken with the yogurt, lemon juice, garlic and spices. let it marinate while you prep the sauce ingredients.\n\nmelt 1 tbsp butter in a skillet over medium-high heat. sear the chicken until browned on both sides, then set it aside.\n\nin the same pan, melt another tbsp of butter and cook the onion until soft. stir in the garlic, ginger and spices and cook for about a minute. add the passata and simmer for 10 minutes, then stir in the cream.\n\nblend the sauce until smooth, then pass it through a fine-mesh sieve for that silky texture. pour it back into the pan, add the chicken and simmer gently until it’s cooked through. stir in the remaining butter and season with salt to taste.\n\nfinish with a swirl of cream and fresh cilantro, and serve with warm homemade garlic naan for scooping up all that sauce.\n\n#butterchicken #garlicnaan #homemadenaan #butterchickenrecipe #chickendinner\n\nSPOKEN TRANSCRIPT (what they say in the video -- the method is usually here, and often includes steps the caption omits):\nLet's take it nice and easy. It's gonna be so easy. For us to fall in love. For us to fall in love.",
+  "sourceNotes": "The spoken transcript contains no usable method or ingredient information beyond what the caption provides — it appears to be song lyrics playing in the background, not cooking narration. All method and quantities are sourced from the caption exclusively. The garlic naan recipe is referenced but not included; it will need to be added as a separate recipe. Built from the caption and the voiceover together -- check amounts before cooking.",
+  "confidence": "medium"
+}
